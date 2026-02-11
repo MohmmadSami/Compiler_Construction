@@ -1,0 +1,15 @@
+# Ignore CMake build folders
+cmake-build-debug/
+cmake-build-release/
+build/
+
+# Ignore all cmake build folders inside subdirectories
+**/cmake-build-debug/
+**/cmake-build-release/
+
+# Ignore executables
+*.exe
+*.out
+
+# Ignore CLion files
+.idea/
